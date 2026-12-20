@@ -1,0 +1,20 @@
+{
+  "name": "regza-control",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local HomeKit controls for REGZA TVs on macOS",
+  "bin": { "regza": "dist/src/cli.js" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "tsc && chmod +x dist/src/cli.js && swiftc -module-cache-path \"${TMPDIR:?}/regza-swift-modules\" src/KeychainHelper.swift -o dist/regza-keychain && sh scripts/build-launcher.sh",
+    "test": "node \"$npm_execpath\" run build && node --test dist/tests/*.test.js && python3 -B -m unittest discover -s integrations/muse -p 'test_*.py'",
+    "regza": "node dist/src/cli.js"
+  },
+  "dependencies": {
+    "hap-controller": "0.10.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.15",
+    "typescript": "5.9.3"
+  }
+}

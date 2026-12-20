@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+root="$HOME/Library/Application Support/REGZA Control"
+unset DEBUG NODE_OPTIONS NODE_DEBUG NODE_PATH
+exec "$root/bin/node" "$root/dist/src/cli.js" "$@"

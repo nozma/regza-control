@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>local.regza-control.launcher</string>
+  <key>CFBundleName</key><string>REGZA Control</string>
+  <key>CFBundleExecutable</key><string>RegzaLauncher</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>LSUIElement</key><true/>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>REGZA を検出して、状態の確認と依頼された操作を行います。</string>
+  <key>NSBonjourServices</key>
+  <array><string>_hap._tcp</string></array>
+</dict>
+</plist>
